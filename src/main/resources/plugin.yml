@@ -1,0 +1,12 @@
+name: GoldShop
+version: 1.0.0
+main: com.goldshop.GoldShopPlugin
+api-version: '26.2'
+commands:
+  shop:
+    description: Open or manage the Gold Shop
+    usage: /shop [add|remove|setprice]
+permissions:
+  goldshop.admin:
+    description: Allow OP to manage shop items
+    default: op

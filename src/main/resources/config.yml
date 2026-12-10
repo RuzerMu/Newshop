@@ -1,0 +1,7 @@
+items:
+  mace:
+    material: MACE
+    price: 441
+  totem:
+    material: TOTEM_OF_UNDYING
+    price: 100
